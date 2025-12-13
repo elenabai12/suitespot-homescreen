@@ -1,7 +1,4 @@
-/* App.css */
 
-/* Global Reset for box-sizing is often helpful in index.css, 
-   but adding here to be safe */
    * {
     box-sizing: border-box;
   }
